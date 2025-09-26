@@ -141,6 +141,13 @@ Once the environment and database are set up, you can run the application with t
    python run.py
    ```
 
+3. **Run Inside PLSQL to  check table data:**
+
+    ```bash
+    \dt public.*
+    select * from item;
+    ```
+
    The application will start, and you can access it via the specified host and port in your configuration.
 
 ## License
